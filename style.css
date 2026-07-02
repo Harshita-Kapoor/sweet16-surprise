@@ -1,0 +1,21 @@
+.stApp{
+background-color:#ffd9ec;
+
+background-image:
+radial-gradient(white 8px, transparent 8px);
+
+background-size:60px 60px;
+
+font-family:'Trebuchet MS';
+}
+
+h1{
+text-align:center;
+color:#ff1493;
+font-size:60px;
+}
+
+p{
+text-align:center;
+font-size:22px;
+}
